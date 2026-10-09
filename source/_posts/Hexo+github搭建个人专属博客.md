@@ -16,7 +16,7 @@ cover: /medias/Hexo.png
 
 视频链接如下：
 
-【黑马程序员Git全套教程，完整的git项目管理工具教程，一套精通git】 https://www.bilibili.com/video/BV1MU4y1Y7h5/?p=5&share_source=copy_web&vd_source=aea6b8ca9dfcd60d1a152bd9497b5c60
+【黑马程序员Git全套教程，完整的git项目管理工具教程，一套精通git】 <https://www.bilibili.com/video/BV1MU4y1Y7h5/?p=5&share_source=copy_web&vd_source=aea6b8ca9dfcd60d1a152bd9497b5c60>
 
 {% asset_img image-20251121213851949.png%}
 
@@ -53,11 +53,11 @@ npm config set cache "D:\develop\Node\anzhuang\node_cache"
 
 ##### 2.1.2 配置环境变量
 
-win10&win11：右键此电脑——属性——高级系统设置——高级——环境变量
+win10\&win11：右键此电脑——属性——高级系统设置——高级——环境变量
 
 {% asset_img image-20251121215108567.png%}
 
-**（1） 创建 NODE_HOME 变量**
+**（1） 创建 NODE\_HOME 变量**
 
 **变量值为nodejs的安装地址**
 
@@ -138,11 +138,11 @@ cnpm install -g hexo-cli
 
 {% asset_img image-20251121220824353.png%}
 
-**4.4 初始化完成后，在存放项目的文件夹中会出现以下配置文件** 
+**4.4 初始化完成后，在存放项目的文件夹中会出现以下配置文件**
 
 {% asset_img image-20251121220900832.png%}
 
-**4.5 在git窗口，输入:hexo s,开启本地预览服务，打开浏览器访问 [http://localhost:4000](https://link.zhihu.com/?target=http%3A//localhost%3A4000/) 即可看到博客内容**
+**4.5 在git窗口，输入:hexo s,开启本地预览服务，打开浏览器访问** **[http://localhost:4000](https://link.zhihu.com/?target=http%3A//localhost%3A4000/)** **即可看到博客内容**
 
 {% asset_img image-20251121220930305.png%}
 
@@ -182,11 +182,11 @@ git clone git@github.com:jerryc127/hexo-theme-butterfly.git hexo-theme-butterfly
 
 {% asset_img image-20251121221353573-1766062095534-28.png%}
 
-**（4）打开Hexo根目录下的_config.yml文件，将theme: landscape改为theme: hexo-theme-butterfly用于切换主题**
+**（4）打开Hexo根目录下的\_config.yml文件，将theme: landscape改为theme: hexo-theme-butterfly用于切换主题**
 
 **也就是说根据themes文件夹内部的文件夹名字来选择对应的主题渲染。**
 
-**（5）然后在git Bash here窗口，输入以下指令，打开浏览器访问 [http://localhost:4000](https://link.zhihu.com/?target=http%3A//localhost%3A4000/) 即可看到新的博客主题**
+**（5）然后在git Bash here窗口，输入以下指令，打开浏览器访问** **[http://localhost:4000](https://link.zhihu.com/?target=http%3A//localhost%3A4000/)** **即可看到新的博客主题**
 
 ```cmd
 hexo clean //执行此命令后继续下一条
@@ -310,7 +310,7 @@ marked:
 
 {% asset_img image-20251122153351815-1766062342182-37.png%}
 
-**然后，在正常编写文章内容时，不需要管，会按照指定的保存路径保存图片**，但是这样上传到网站上是无法展示图片的。当文章全部完成之后，我们需要在每个图片的上面都按照下面的格式加上一行图片相关的markdown代码，加完之后，删除原先的图片，这样网站就可以根据markdown的asset_img标签插件解析渲染图片。
+**然后，在正常编写文章内容时，不需要管，会按照指定的保存路径保存图片**，但是这样上传到网站上是无法展示图片的。当文章全部完成之后，我们需要在每个图片的上面都按照下面的格式加上一行图片相关的markdown代码，加完之后，删除原先的图片，这样网站就可以根据markdown的asset\_img标签插件解析渲染图片。
 
 **正确的引用图片方式是使用下列的标签插件**
 
@@ -328,7 +328,7 @@ marked:
 {% asset_img image-20251122153351815.png%}
 ```
 
-所有文章前面的**asset_img**都是不变的，只需要修改图片的文件名即可。
+所有文章前面的**asset\_img**都是不变的，只需要修改图片的文件名即可。
 
 ### 3.文章标题的显示
 
@@ -358,7 +358,7 @@ url: https://cuicanxingheya1.netlify.app
 
 ### 5.butterfly主题
 
-我们需要根据theme主题自己当初下载时定义的文件名(hexo-theme-butterfly,)把其内部自定义的配置文件_config.yml内容完整复制一份，并在Hexo文件根目录，创建一个新文件_config.hexo-theme-butterfly.yml，把刚才复制的主题内部的配置文件内容完整粘贴过去，这样再用Netlify部署上线的时，才能被正确解析，否则无法正常渲染。
+我们需要根据theme主题自己当初下载时定义的文件名(hexo-theme-butterfly,)把其内部自定义的配置文件\_config.yml内容完整复制一份，并在Hexo文件根目录，创建一个新文件\_config.hexo-theme-butterfly.yml，把刚才复制的主题内部的配置文件内容完整粘贴过去，这样再用Netlify部署上线的时，才能被正确解析，否则无法正常渲染。
 
 {% asset_img image-20251122205330922-1766062392369-40.png%}
 
@@ -376,7 +376,7 @@ npm install --save hexo-tag-aplayer
 
 **(2) 修改或者加入一些配置信息**
 
-下面这个配置信息需要添加在Hexo文件根目录下的_config.yml文件中，原始文件中没有
+下面这个配置信息需要添加在Hexo文件根目录下的\_config.yml文件中，原始文件中没有
 
 ```yml
 aplayer:
@@ -393,7 +393,7 @@ aplayerInject:
   per_page: true
 ```
 
-以本博客为例，在博客Hexo的根目录下的source文件内部创建music文件夹并在其内部创建文件index.md文件路径如下（\source\music\index.[md文件](https://so.csdn.net/so/search?q=md文件&spm=1001.2101.3001.7020)）
+以本博客为例，在博客Hexo的根目录下的source文件内部创建music文件夹并在其内部创建文件index.md文件路径如下（\source\music\index.[md文件](https://so.csdn.net/so/search?q=md文件\&spm=1001.2101.3001.7020)）
 
 **index.md内容如下：**
 
@@ -424,7 +424,7 @@ pjax:
 
 ### 7.添加live-2d模型
 
-**（1）安装插件- Hexo-Helper-Live2D **
+\*\*（1）安装插件- Hexo-Helper-Live2D \*\*
 
 ```bash
 npm install --save hexo-helper-live2d
@@ -432,7 +432,7 @@ npm install --save hexo-helper-live2d
 
 **（2）安装模型库**
 
-用户可以通过安装不同的模型包来更换看板娘的模型。例如，安装 `live2d-widget-model-wanko模型：
+用户可以通过安装不同的模型包来更换看板娘的模型。例如，安装 \`live2d-widget-model-wanko模型：
 
 ```bash
 npm install --save live2d-widget-model-wanko
@@ -479,9 +479,9 @@ live2d:
 hexo new post "我的第一篇文章"
 ```
 
-生成的文件在 source/_posts/我的第一篇文章.md。
+生成的文件在 source/\_posts/我的第一篇文章.md。
 
-也可以直接把typora中的.md文件复制到hexo内部的source/_post目录内部，但是要在文章顶部加上Front-matter信息，该篇文章才能被hexo识别为博客文章并渲染。
+也可以直接把typora中的.md文件复制到hexo内部的source/\_post目录内部，但是要在文章顶部加上Front-matter信息，该篇文章才能被hexo识别为博客文章并渲染。
 
 **文章头部 Front-matter**
 
@@ -531,7 +531,88 @@ tags: 学习
 
 置顶文章：在 Front-matter 加 `top: true`。
 
-### 9.修改文章封面
+### 9.修改独立页面顶部背景图片
+
+Butterfly 主题中，顶部菜单栏点击之后进入的页面，大多数都是 Hexo 的独立页面，例如标签页、分类页、音乐页、友链页、关于页等。
+
+如果这些页面没有单独配置顶部背景图片，页面顶部可能会显示主题默认的纯色背景。想让某个独立页面显示指定图片，可以直接在这个页面对应的 `index.md` 的 Front-matter 中添加 `top_img`。
+
+以标签页为例，标签页文件路径如下：
+
+```bash
+source/tags/index.md
+```
+
+修改为：
+
+```yml
+---
+title: 标签
+date: 2025-11-24 10:39:38
+type: "tags"
+top_img: /img/tag2.jpg
+---
+```
+
+其中 `/img/tag2.jpg` 表示引用的是 Hexo 根目录下的：
+
+```bash
+source/img/tag2.jpg
+```
+
+关于页也是一样的写法，文件路径如下：
+
+```bash
+source/about/index.md
+```
+
+修改为：
+
+```yml
+---
+title: 关于笔者
+date: 2025-11-24 11:24:40
+top_img: /img/beijing.png
+---
+```
+
+其他独立页面也可以按照这个方式配置：
+
+```yml
+# source/categories/index.md
+top_img: /img/category-bg.jpg
+
+# source/music/index.md
+top_img: /img/music-bg.jpg
+
+# source/link/index.md
+top_img: /img/link-bg.jpg
+```
+
+**注意：**
+
+`tag_img` 和 `category_img` 一般是在主题配置文件中控制具体某个标签、某个分类归档页的默认顶部图片，不一定会影响 `/tags/` 和 `/categories/` 这种汇总页。
+
+因此，像 `/tags/`、`/categories/`、`/about/` 这种菜单入口页面，最稳妥的方式是在各自的 `source/xxx/index.md` 中直接加 `top_img`。
+
+另外，顶部菜单里的“清单”通常只是一个下拉菜单，本身没有独立页面；如果清单下面有“音乐”“照片”“电影”等子页面，需要分别修改这些子页面对应的 `index.md`。
+
+修改完成后，重新生成并本地预览：
+
+```bash
+hexo clean
+hexo g
+hexo s
+```
+
+然后访问对应页面检查效果：
+
+```bash
+http://localhost:4000/tags/
+http://localhost:4000/about/
+```
+
+### 10.修改文章封面
 
 在Hexo根目录下的source文件夹下创建一个medias文件夹，然后里面放入图片，在cover选项下: /img/图片名字，就可以引入
 
