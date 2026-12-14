@@ -2,7 +2,7 @@
 
 基于 [Hexo](https://hexo.io/) 与 [Butterfly](https://github.com/jerryc127/hexo-theme-butterfly) 构建的个人技术博客，记录 **AI 应用开发、深度学习、Java 后端与科研工程** 中的实践沉淀。
 
-- 在线访问：[https://cuicanxingheya1.netlify.app](https://cuicanxingheya1.netlify.app)
+- 在线访问：[https://cuicanxingheya.top](https://cuicanxingheya.top)
 
 ## 技术栈与特性
 
