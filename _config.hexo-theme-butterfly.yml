@@ -30,7 +30,7 @@ menu:
      音乐: /music/ || fas fa-music
      照片: /Gallery/ || fas fa-images
      电影: /movies/ || fas fa-video
-  友链: /link/ || fas fa-link
+  # 友链: /link/ || fas fa-link
   关于: /about/ || fas fa-heart
 
 # --------------------------------------
@@ -58,8 +58,8 @@ code_blocks:
 social:
   # fab fa-github: https://github.com/xxxxx || Github || '#24292e'
   # fas fa-envelope: mailto:xxxxxx@gmail.com || Email || '#4a7dbe'
-  fas fa-qq: mailto:2632303458@qq.com || Email || '#4a7dbe'
-  fas fa-bilibili: https://space.bilibili.com/394967165 || bilibili || '#FB7299'
+  # fas fa-qq: mailto:2632303458@qq.com || Email || '#4a7dbe'
+  # fas fa-bilibili: https://space.bilibili.com/394967165 || bilibili || '#FB7299'
 
 # --------------------------------------
 # Image Settings
@@ -134,7 +134,7 @@ post_meta:
     # Choose: date / relative
     date_format: date
     categories: true
-    tags: fsles
+    tags: false
     label: true
   post:
     # Choose: left / center
@@ -299,7 +299,7 @@ aside:
     enable: true
     description:
     button:
-      enable: true
+      enable: false
       icon: fab fa-github
       text: Follow Me
       link: https://github.com/xxxxxx
@@ -486,8 +486,8 @@ math:
 search:
   # Choose: algolia_search / local_search / docsearch
   # leave it empty if you don't need search
-  use:
-  placeholder:
+  use: local_search
+  placeholder: 输入关键词搜索文章...
 
   # Algolia Search
   algolia_search:
@@ -545,7 +545,7 @@ comments:
   # Leave it empty if you don't need comments
   # Choose: Disqus/Disqusjs/Livere/Gitalk/Valine/Waline/Utterances/Facebook Comments/Twikoo/Giscus/Remark42/Artalk
   # Format of two comments system : Disqus,Waline
-  use:
+  use: Utterances
   # Display the comment name next to the button
   text: true
   # Lazyload: The comment system will be load when comment element enters the browser's viewport.
@@ -610,7 +610,7 @@ waline:
 # Utterances
 # https://utteranc.es/
 utterances:
-  repo:
+  repo: chaogelinjia/hexo-blog
   # Issue Mapping: pathname/url/title/og:title
   issue_term: pathname
   # Theme: github-light/github-dark/github-dark-orange/icy-dark/dark-blue/photon-dark
@@ -1069,7 +1069,7 @@ inject:
     - '<style>#recent-posts .recent-post-item .post_cover { background: var(--card-bg); } #recent-posts .recent-post-item .post_cover .post-bg { object-fit: contain; object-position: center; transform: none !important; } @media (max-width: 768px) { #recent-posts .recent-post-item .post_cover { height: auto !important; } #recent-posts .recent-post-item .post_cover a { display: block; } #recent-posts .recent-post-item .post_cover .post-bg { display: block; width: 100%; height: auto; max-height: 360px; } }</style>'
     # - <link rel="stylesheet" href="/xxx.css">
   bottom:
-      - <div class="aplayer no-destroy" data-id="17475793871" data-server="netease" data-type="playlist" data-fixed="true" data-autoplay="true" data-lrcType="-1"> </div>
+      - <div id="aplayer-fixed" class="no-destroy"></div><script>(function(){function initFixed(){var el=document.getElementById('aplayer-fixed');if(!el||!window.APlayer||el.classList.contains('aplayer'))return;window.aplayers=window.aplayers||[];window.aplayers.push(new APlayer({container:el,fixed:true,autoplay:false,mutex:true,loop:'all',theme:'#49b1f5',audio:[{name:'The truth that you leave',artist:'Pianoboy高至豪',url:'/music/audio/the-truth-that-you-leave.mp3',cover:'/img/music-bg.jpg'},{name:'七里香',artist:'周杰伦',url:encodeURI('/music/audio/周杰伦 - 七里香.flac'),cover:'/img/music-bg.jpg'},{name:'一点点',artist:'周杰伦',url:encodeURI('/music/audio/周杰伦 - 一点点.flac'),cover:'/img/music-bg.jpg'},{name:'你听得到',artist:'周杰伦',url:encodeURI('/music/audio/周杰伦 - 你听得到.FLAC'),cover:'/img/music-bg.jpg'},{name:'牛仔很忙',artist:'周杰伦',url:encodeURI('/music/audio/周杰伦 - 牛仔很忙.flac'),cover:'/img/music-bg.jpg'}]}));}document.addEventListener('DOMContentLoaded',initFixed);window.addEventListener('load',initFixed);})();</script>
     # - <script src="xxxx"></script>
 
 # CDN Settings
@@ -1094,8 +1094,8 @@ CDN:
     # activate_power_mode:
     # algolia_js:
     # algolia_search:
-    # aplayer_css:
-    # aplayer_js:
+    aplayer_css: /aplayer/APlayer.min.css
+    aplayer_js: /aplayer/APlayer.min.js
     # artalk_css:
     # artalk_js:
     # blueimp_md5:

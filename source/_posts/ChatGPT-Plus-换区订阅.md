@@ -6,7 +6,7 @@ tags:
   - "Google Play"
   - "跨境支付"
   - "汇率"
-categories: "AI应用开发"
+categories: "科研"
 cover: /2026/11/01/ChatGPT-Plus-换区订阅/cover.jpg
 top_img: /2026/11/01/ChatGPT-Plus-换区订阅/banner.jpg
 description: "同一份 ChatGPT Plus，换成日本区结算后，每月扣款从 ¥152.20 降到 ¥121.49。换区要准备三件事：法定地址、一张万事达卡、手机端。"
